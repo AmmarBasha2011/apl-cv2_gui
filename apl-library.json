@@ -1,0 +1,20 @@
+{
+  "name": "cv2_gui",
+  "package": "cv2-gui",
+  "version": "1.0.0",
+  "title": "مكتبة cv2_gui — مكتبة cv2_gui للغة APL للغة APL",
+  "description": "مكتبة cv2_gui للغة APL. كلمات عربية للغة APL تلف حزمة cv2_gui.",
+  "entry": "cv2_gui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cv2-gui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cv2_gui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cv2_gui"
+}
